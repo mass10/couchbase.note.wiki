@@ -8,3 +8,8 @@
 ```
 
 - lsb_release が無いというエラーが報告されるが、パッケージシステム=RPM、OS=64bit という情報が正しく読み取られているようなので無視した。
+
+```
+# yum install python-devel
+# pip install couchbase
+```
